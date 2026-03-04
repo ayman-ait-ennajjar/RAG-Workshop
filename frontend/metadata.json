@@ -1,0 +1,4 @@
+{
+  "name": "RAG Chatbot Client",
+  "description": "A clean React frontend for a local RAG backend, featuring PDF upload and conversational interface."
+}
